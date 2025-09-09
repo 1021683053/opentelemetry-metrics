@@ -1,10 +1,10 @@
 {
   "name": "opentelemetry-metrics",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "type": "module",
   "main": "lib/lib.umd.js",
   "module": "lib/lib.es.js",
-  "types": "lib/types/src/index.d.ts",
+  "types": "lib/types/lib.es.d.ts",
   "files": [
     "lib"
   ],

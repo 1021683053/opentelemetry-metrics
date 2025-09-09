@@ -86,7 +86,7 @@ const metrics = {
     return _metrics_.createUpDownCounter(...args)
   },
   force: () => {
-    // _metrics_.force()
+    _metrics_.force()
   },
 }
 
